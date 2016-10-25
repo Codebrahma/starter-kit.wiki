@@ -3,5 +3,5 @@ The purpose of ths repository is to maintain best practices and recommended modu
 * ReactJS
 * Rails
 * NodeJS
-* MeteorJS
+* [MeteorJS](https://github.com/Codebrahma/starter-kit/wiki/MeteorJS)
 * AngularJS
